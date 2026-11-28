@@ -17,19 +17,15 @@ def create_app():
     with app.app_context():
         db.create_all()
 
-    CORS(
-        app,
-        resources={
-            r"/api/*": {
-                "origins": [
-                    "http://localhost:5173",
-                    "http://127.0.0.1:5173",
-                    "http://localhost:3000",
-                    "http://127.0.0.1:3000"
-                ]
-            }
-        }
-    )
+    CORS(app, resources={
+    r"/api/*": {
+        "origins": [
+            "http://localhost:5173",
+            "http://127.0.0.1:5173",
+            "https://YOUR-VERCEL-DOMAIN.vercel.app"
+        ]
+    }
+    })
 
     @app.route("/", methods=["GET"])
     def home():
