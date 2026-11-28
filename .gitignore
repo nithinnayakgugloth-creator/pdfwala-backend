@@ -1,0 +1,27 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+*.pem
+*.key
+uploads/*
+processed/*
+.pytest_cache/
+.coverage
+.DS_Store
+*.log
+# Generated test outputs
+*_output.*
+*_test.*
+compressed_image.png
+cropped_test.png
+passport_photo.jpg
+passport_photo_sheet.jpg
+# Generated test files
+converted_png_pages.zip
+extracted_pages.pdf
